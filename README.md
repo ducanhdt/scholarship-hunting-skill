@@ -6,6 +6,26 @@ Say `kickoff`, tell it your target programs, and you're being coached in under 2
 
 ---
 
+## Setup
+
+1. Download this repo as a ZIP and extract it (or clone it).
+2. Rename `SKILL.md` to the config file your AI CLI expects:
+
+| Tool | Rename `SKILL.md` to |
+|------|----------------------|
+| [Claude Code](https://claude.ai/code) | `CLAUDE.md` |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | `GEMINI.md` |
+| [OpenAI Codex](https://github.com/openai/codex) | `AGENTS.md` |
+
+3. Open the folder in your CLI and run:
+   ```
+   kickoff
+   ```
+
+That's it. No install. No config file. Just rename and go.
+
+---
+
 ## What It Coaches
 
 **Research & Analysis**
